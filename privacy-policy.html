@@ -31,13 +31,14 @@
 <main>
 
 <h1>XeroPlayer Privacy Policy</h1>
-<p class="muted">Last updated: 28 October 2026. This policy covers the XeroPlayer app for Android and its plugin store.</p>
+<p class="muted">Last updated: 22 December 2026. This policy covers the XeroPlayer app for Android and its plugin store.</p>
 
 <div class="card">
   <strong>The short version.</strong> XeroPlayer plays the music on your phone. Your music library and your listening history
-  never leave your phone. Data goes to our servers only if you use the plugin store: then we keep what the store needs
+  are not sent to us. Data goes to our servers only if you use the plugin store: then we keep what the store needs
   (your Google account, your bits and unlocks, and, if you write reviews, your nickname and reviews).
   You can delete your account inside the app at any time.
+  If you use <em>Identify song</em> and press search, that one song's title, artist and length are sent to MusicBrainz.
 </div>
 
 <h2>1. Who we are</h2>
@@ -45,9 +46,9 @@
 Contact for anything in this policy, including privacy requests: <span class="fill">xerowaredev@gmail.com</span>.</p>
 
 <h2>2. What stays on your phone</h2>
-<p>These are kept only on your phone, are never sent to us, and are removed when you uninstall the app:</p>
+<p>These are kept on your phone, are never sent to us, and are removed when you uninstall the app (the one thing that can go to another service, a song you ask to identify, is described in section 5):</p>
 <ul>
-  <li><strong>Your music library:</strong> the list of songs, albums and artists found on your phone, cover art thumbnails, playlists and the play queue.
+  <li><strong>Your music library:</strong> the list of songs, albums and artists found on your phone, cover art thumbnails, playlists, the play queue, and the details and covers you chose with Identify song.
       The app reads your audio files after you allow access to music and audio (Android's "READ_MEDIA_AUDIO" permission). It does not upload them.</li>
   <li><strong>Your listening history</strong> (what you played, when, for how long, and which output such as speaker or Bluetooth you used) and the
       statistics, year recap and achievements progress worked out from it. You can switch recording off in Settings and clear the history at any time.</li>
@@ -76,39 +77,50 @@ In the European Economic Area, the UK and Switzerland, the app asks for your con
 We receive from Google only a confirmation that you finished an ad, together with your random user id, so we can credit the bit.
 There is no advertising anywhere else in the app and nothing is sold to advertisers.</p>
 
-<h2>5. Who else handles data</h2>
+<h2>5. Identifying a song</h2>
+<p><em>Identify song</em> is optional and finds the right details and cover for a badly tagged song. Nothing is sent until you press search.</p>
+<ul>
+  <li>When you press search, the title and artist in the search boxes, and the song's length, are sent to <strong>MusicBrainz</strong> (run by the MetaBrainz Foundation).</li>
+  <li>When you pick one of the results, its cover is requested from the <strong>Cover Art Archive</strong> (run with the <strong>Internet Archive</strong>), using the MusicBrainz id of that release.</li>
+</ul>
+<p>Like any internet service, they see your IP address, and the request names the app and its version. These requests carry no account, e-mail or user id, and they don't go through our servers.
+What these services keep is covered by their own privacy policies. Your music files are not uploaded and not changed.</p>
+
+<h2>6. Who else handles data</h2>
 <ul>
   <li><strong>Google</strong>: sign-in, Google Play payments and Google AdMob.</li>
+  <li><strong>MetaBrainz Foundation</strong> (MusicBrainz) and the <strong>Internet Archive</strong> (Cover Art Archive): only when you use Identify song, as described in section 5.</li>
   <li><strong>Supabase</strong>: hosts the store's database and login for us, in <span class="fill">the EU</span>. It processes data only on our behalf.</li>
 </ul>
 <p>We do not sell your data and do not use it for advertising or profiling. There are no analytics or tracking services in the app.</p>
 
-<h2>6. Why we may use your data (GDPR)</h2>
+<h2>7. Why we may use your data (GDPR)</h2>
 <ul>
   <li><strong>To provide the store you asked for</strong> (contract): sign-in, bits, unlocks, purchases and rewards.</li>
+  <li><strong>To identify a song when you ask</strong> (contract): sending the search to MusicBrainz and fetching the cover.</li>
   <li><strong>Legal obligations</strong>: keeping sales records for accounting and tax.</li>
   <li><strong>Our legitimate interest</strong>: preventing fraud and abuse, running and moderating reviews.</li>
   <li><strong>Your consent</strong>: for advertising data in the ad consent form, which you can withdraw at any time.</li>
 </ul>
 
-<h2>7. How long we keep it</h2>
+<h2>8. How long we keep it</h2>
 <p>Store data stays while your account exists. When you delete your account, your login, e-mail, nickname, reviews, votes, hidden-people list and wallet are deleted.
 The sales records (purchases, spends, unlocks, rewards) are kept <strong>without your name or e-mail</strong>, under a random number only, for as long as accounting and tax rules require.
 They can no longer be linked to you by us.</p>
 
-<h2>8. Your rights, and deleting your account</h2>
+<h2>9. Your rights, and deleting your account</h2>
 <p>You can ask us for a copy of your data, to correct it, to delete it, to restrict or object to its use, and to receive it in a portable form. You may also complain to your data protection authority
 (in Italy, the Garante per la protezione dei dati personali).</p>
 <p><strong>To delete your account:</strong> open Settings → Open the store → <em>Delete account</em> and follow the two steps. Details, including what to do if you no longer have the app, are on the
 <a href="delete-account.html">account deletion page</a>. For any other request, write to <span class="fill">xerowaredev@gmail.com</span> from the e-mail address of your Google account.</p>
 
-<h2>9. Children</h2>
+<h2>10. Children</h2>
 <p>XeroPlayer is not directed at children. The store needs a Google account and Google Play, which have their own age limits. If you believe a child has created a store account, contact us and we will delete it.</p>
 
-<h2>10. Security</h2>
-<p>Store traffic is encrypted in transit. Unlock tokens are signed so they cannot be changed on the phone. No system is perfectly secure, but we only keep what the store needs.</p>
+<h2>11. Security</h2>
+<p>Store traffic and Identify song requests are encrypted in transit. Unlock tokens are signed so they cannot be changed on the phone. No system is perfectly secure, but we only keep what the store needs.</p>
 
-<h2>11. Changes</h2>
+<h2>12. Changes</h2>
 <p>If this policy changes in a way that matters, we will update the date at the top of this page.</p>
 
 </main>
